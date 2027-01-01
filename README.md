@@ -6,13 +6,12 @@
 
 ### [Download for Windows · Télécharger · تحميل البرنامج](https://github.com/walidouaissa87/CNEC-Algerie-Simulator/releases/latest)
 
+<p align="center"><a href="https://raw.githubusercontent.com/walidouaissa87/walidouaissa87.github.io/main/previews/cnec.png"><img src="https://raw.githubusercontent.com/walidouaissa87/walidouaissa87.github.io/main/previews/cnec.png" width="840" alt="تفصيل نقاط ملف الترقية حسب الأنشطة"></a><br><em>تفصيل نقاط ملف الترقية حسب الأنشطة</em></p>
+
 Estimate points for an academic application. Unofficial simulator.
 
 Estimez les points d’un dossier CNEC. Simulation non officielle.
 
 قدّر نقاط ملف الترقية لدى اللجنة الجامعية الوطنية. المحاكاة غير رسمية.
-
-![CNEC Algérie](https://github.com/user-attachments/assets/70c0137e-95c4-4614-a1f7-c6838a3957b5)
-
 
 [Report an issue · Signaler un problème · الإبلاغ عن مشكلة](https://github.com/walidouaissa87/CNEC-Algerie-Simulator/issues) · [Blog](https://dr-aissa-meflah.blogspot.com/)
